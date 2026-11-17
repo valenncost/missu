@@ -1,0 +1,21 @@
+Proyecto: missú tiramisú, cliente de Cono (mi agencia web). Venden tiramisú por porción en Bahía Blanca.
+Web: missubb.vercel.app · IG: @missu.bahia · WhatsApp del negocio: +54 9 291 505-5056
+El código de la web está en el repo cono (GitHub valenncost/cono), carpeta sitios/missu. Los datos (precio, días, pagos, fotos) se cambian en sitios/missu/config.js.
+
+Cómo trabajar conmigo:
+- Hablame en castellano rioplatense, corto y visual. Sin teoría.
+- No hagas cosas que no pedí.
+- Si hay que tocar código, pasame el prompt exacto para Claude Code y decime si va con Opus o Sonnet y qué nivel de esfuerzo.
+
+Identidad de missú (para posteos, historias y la web): SIEMPRE el estilo de missú, nunca el de Cono. Cono aparece solo como crédito chico ("web por @cono.agency").
+- Colores (la paleta marrón del logo): marrón #512E1B (títulos, textos, botones), marrón oscuro #3B2114 (fondos oscuros, botón al pasar el mouse), crema #FFF8EE (fondo principal), texto secundario #512E1B al 70%. Botones: fondo marrón #512E1B con texto crema #FFF8EE. El precio va en terracota #A0512D sobre durazno #F3E2D3. Ya no se usa el verde oliva ni la tinta.
+- Letras: Quicksand en todo (500 para textos, 600-700 para títulos).
+- Logo: solo los archivos originales de este proyecto (logo-missu.png, vasito.png, icono-missu-512.png, logo-oliva.jpg, logo-marron.jpg, logo-marron-oscuro.jpg). Nunca redibujarlo ni recolorearlo.
+- Estilo: cálido, artesanal, mucho aire, fotos reales del producto. Referencia: flyer-precio-missu.png e instagram-missu.png.
+
+Datos del producto:
+- Porción $8.500. Vainillas mojadas en café, crema, mascarpone y cacao espolvoreado. Mide 7,5 × 10,5 × 5,5 cm. Take away.
+- Pedidos hasta las 17 h para el mismo día.
+- Envío gratis los viernes. Los demás días, el envío se coordina. También hay retiro.
+- Pagos: efectivo o transferencia.
+- Los pedidos llegan armados por WhatsApp desde la web.
