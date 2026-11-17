@@ -1,6 +1,6 @@
 Proyecto: missú tiramisú, cliente de Cono (mi agencia web). Venden tiramisú por porción en Bahía Blanca.
 Web: missubb.vercel.app · IG: @missu.bahia · WhatsApp del negocio: +54 9 291 505-5056
-El código de la web está en el repo cono (GitHub valenncost/cono), carpeta sitios/missu. Los datos (precio, días, pagos, fotos) se cambian en sitios/missu/config.js.
+El código de la web está en el repo missu (GitHub valenncost/missu). Los datos (precio, días, pagos, fotos) se cambian en config.js.
 
 Cómo trabajar conmigo:
 - Hablame en castellano rioplatense, corto y visual. Sin teoría.
