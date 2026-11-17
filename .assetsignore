@@ -1,3 +1,9 @@
 wrangler.jsonc
 .assetsignore
 vercel.json
+.wrangler
+.git
+.gitignore
+README.md
+CLAUDE.md
+notas
